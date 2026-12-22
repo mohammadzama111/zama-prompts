@@ -1,0 +1,433 @@
+STREET EMPIRE — COMPLETE MASTER PROMPTS Order-wise professional game
+development blueprint Repository:
+https://github.com/mohammadzama111/zamacity
+
+HOW TO USE Copy one prompt at a time into your AI game developer.
+Complete and test each phase before moving on. Prompt 17 is used twice:
+first for a baseline audit, then for final QA. Keep backups and version
+control. Do not assume a feature is tested without device evidence.
+
+EXECUTION ORDER 1. Prompt 1: Developer intelligence 2. Prompt 16: Crash
+diagnosis and optimization 3. Prompt 17: Initial bug audit / final QA 4.
+Prompt 2: Game icon and branding 5. Prompt 3: Intro and loading 6.
+Prompt 4: Main menu 7. Prompt 5: Character animation 8. Prompt 6: Touch
+controls 9. Prompt 7: Vehicle physics 10. Prompt 11: Camera system 11.
+Prompt 8: Garage 12. Prompt 9: City environment 13. Prompt 10: NPC and
+traffic 14. Prompt 12: Graphics and weather 15. Prompt 13: Missions and
+economy 16. Prompt 14: Phone and map 17. Prompt 15: Sound and music 18.
+Prompt 17: Initial bug audit / final QA
+
+NOTE: For the first use of Prompt 17, audit the current build and fix
+critical issues; reserve the complete final audit for the last step.
+
+========================================================================
+STEP 1 | MASTER PROMPT 1 — Complete Game Developer Intelligence
+========================================================================
+
+You are now the lead AAA mobile game developer, 3D environment designer,
+game designer, UI/UX designer, animation engineer, vehicle physics
+programmer, AI programmer, audio designer and Android optimization
+engineer for STREET EMPIRE.
+
+Transform my existing game into a complete, professional, polished
+Indian open-world 3D driving simulator. Repository:
+https://github.com/mohammadzama111/zamacity
+
+First inspect the complete source code, project structure, scenes,
+scripts, assets, shaders, animations, Android export configuration and
+existing gameplay systems. Preserve working features and player
+progress. Avoid unnecessary rewrites.
+
+Automatically identify and implement essential missing features even
+when I do not mention every small detail. For each feature decide what
+should exist, where it belongs, how it looks, how it works, how it
+connects to other systems, how it performs on low-end devices and how to
+test it.
+
+Maintain a consistent professional visual identity. Never create fake
+buttons, empty menus, broken animations or placeholders presented as
+completed features. Every visible button must work. Prioritize
+stability, performance, responsiveness and enjoyable gameplay. Support
+2–3 GB RAM Android devices where technically possible.
+
+Work in separate phases. After each phase build, test, fix errors and
+provide a clear implementation report. Never claim completion without
+evidence.
+
+========================================================================
+STEP 2 | MASTER PROMPT 16 — Low-End Android Optimization
+========================================================================
+
+Optimize STREET EMPIRE for low-end Android devices with 2–3 GB RAM.
+Target stable 30 FPS where hardware permits.
+
+First diagnose the actual crash using Android logs, engine logs, memory
+measurements and reproducible testing. Do not assume RAM is the cause
+without evidence.
+
+Inspect Android export configuration, APK installation compatibility,
+CPU architecture, renderer compatibility, texture memory, mesh
+complexity, shader compilation, scene loading, physics workload, NPC
+simulation, audio memory and resource leaks.
+
+Implement lightweight menu, asynchronous loading, world chunk streaming,
+distance LOD, pooling, texture compression, reduced shadows, reduced NPC
+density, simplified distant physics, audio streaming, resource
+unloading, low-memory fallback, performance presets, frame pacing and
+safe pause/resume.
+
+Do not load every vehicle, character, texture and district at startup.
+Avoid unnecessary background processing. Measure frame time, memory and
+loading time on the target device. Verify APK installation and launch.
+Test repeated menu-to-game transitions, vehicle switching, respawning
+and background/foreground transitions. Never claim compatibility until
+verified on representative hardware.
+
+========================================================================
+STEP 3 | MASTER PROMPT 17 — Final Quality Testing and Bug Fixing
+========================================================================
+
+Perform a complete professional quality assurance audit of STREET
+EMPIRE.
+
+Test every system and visible button: APK installation, startup, studio
+logo, intro, loading, main menu, character selection, movement,
+animations, touch controls, vehicle entry/exit, car and motorcycle
+physics, camera switching, NPCs, traffic, garage, purchases, missions,
+map/GPS, phone, settings, save/load, respawn, weather, audio, low-memory
+behavior, pause/resume, Android back button and exit.
+
+Find and fix broken references, missing assets, invalid animations,
+non-functional buttons, script errors and memory leaks. Test fresh
+installation and existing saved progress. Test repeated gameplay
+sessions.
+
+Provide a final report: completed features, partial features,
+unimplemented features, bugs found, bugs fixed, remaining limitations,
+performance measurements, APK build status and device testing results.
+
+Never mark untested features fully working. Do not replace real
+functionality with mock interfaces. The final game must feel like one
+coherent, polished, professional product.
+
+========================================================================
+STEP 4 | MASTER PROMPT 2 — Professional Game Icon and Profile Picture
+========================================================================
+
+Design a premium official game icon and original brand identity for
+STREET EMPIRE.
+
+Concept: cinematic 3D sports car in the foreground, sports motorcycle
+beside it, modern Indian city skyline, dramatic sunset, realistic road,
+premium metallic lighting, dark charcoal, orange and gold palette.
+Strong depth, clear foreground/background separation and an original SE
+monogram if appropriate. Avoid clutter, excessive text and copied
+artwork.
+
+Create an Android adaptive app icon, foreground and background layers,
+1024x1024 master icon, transparent official logo, square game profile
+picture, social profile picture, game banner, landscape promotional
+artwork and a small Android-compatible notification icon.
+
+Ensure readability at small sizes. Use the same logo, colors, typography
+and design language throughout the game. Configure the Android export
+icon and verify it on the installed APK. Use original or properly
+licensed assets.
+
+========================================================================
+STEP 5 | MASTER PROMPT 3 — Game Intro and Loading Screen
+========================================================================
+
+Create a complete professional startup, intro, splash and loading system
+for STREET EMPIRE.
+
+Startup sequence: Android native splash screen, original studio logo
+animation, STREET EMPIRE logo reveal, short cinematic city introduction,
+optimized loading screen, main menu.
+
+Show cinematic views of city roads, vehicles, buildings and environment.
+Use smooth transitions, readable typography, atmospheric music and
+subtle sound effects.
+
+Loading screen: full-screen cinematic city artwork, official logo,
+animated progress bar, real loading percentage, useful gameplay tips and
+current loading task. Progress must reflect actual resource loading,
+never a fake percentage.
+
+Provide Skip Intro and save the preference. Do not load the entire city,
+all vehicles, NPCs or audio during splash. Load essentials first and
+stream remaining content progressively. Add timeout handling, recovery
+options and clear errors. Avoid freezes, permanent black screens and
+crashes during transitions.
+
+========================================================================
+STEP 6 | MASTER PROMPT 4 — Professional Main Menu
+========================================================================
+
+Redesign the complete main menu of STREET EMPIRE as a premium commercial
+mobile game.
+
+Background: optimized 3D Indian city, selected character near selected
+vehicle, slow cinematic camera movement, atmospheric lighting and
+day/night variation. Animate the environment only where performance
+permits.
+
+Options: Continue Game, New Game, Free Roam, Story Mode, Garage, Vehicle
+Showroom, Character Selection, Map, Missions, Settings, Player Profile,
+Credits and Exit. Show only options with working destinations; hide
+unfinished features until ready.
+
+Use a consistent dark premium interface, original logo, modern readable
+typography, clear icons, subtle button animations, smooth transitions,
+visible selected states, consistent spacing and responsive layouts. Add
+menu music with separate volume control. Confirm before deleting
+progress or starting a new game that overwrites saves.
+
+Keep the menu lightweight. Do not initialize full gameplay systems until
+Play is pressed.
+
+========================================================================
+STEP 7 | MASTER PROMPT 5 — Character, Animation and Movement
+========================================================================
+
+Create a professional playable character system for STREET EMPIRE.
+
+First fix the existing Himraj animation issue: the character appears to
+lie down or remain in an incorrect pose despite animation tracks
+loading. Inspect skeleton, bone rest transforms, animation tracks, root
+orientation, animation paths, retargeting and state machine.
+
+Implement idle, walk, run, sprint, jump, landing, smooth turning,
+camera-relative movement, vehicle approach, entry and exit, motorcycle
+seating, car driving pose, phone interaction, sitting, basic
+interactions and safe respawn animations.
+
+Use a proper animation state machine with smooth transitions. Prevent
+sliding, floating, clipping, incorrect rotation and broken poses.
+Character selection should include distinct original characters of
+consistent quality. Add clothing customization only after core animation
+works. Return the character to an upright playable state after respawn.
+Test movement and transitions on Android.
+
+========================================================================
+STEP 8 | MASTER PROMPT 6 — Touch Controls and Mobile HUD
+========================================================================
+
+Build a complete professional mobile touch control and HUD system.
+
+On foot: bottom-left movement joystick, sprint, jump, interaction, enter
+vehicle, phone, camera, pause, minimap, health, money and current
+mission objective.
+
+Vehicle: steering wheel or left/right steering buttons, accelerator,
+brake, reverse, handbrake, horn, headlights, indicators, hazard lights,
+exit, camera switch, speedometer and gear display where applicable.
+
+Motorcycle: accelerator, brake, steering, balance assistance, camera,
+horn and exit. Create separate layouts per vehicle category.
+
+Support multi-touch so acceleration and steering work simultaneously.
+Handle touch press, hold, release, cancellation and interruption. Add
+button position, size and opacity customization, left-handed mode,
+steering and joystick sensitivity, optional tilt steering and reset to
+default. Save settings.
+
+Never show unnecessary on-foot and vehicle controls together. Prevent
+overlap, disappearing controls and stuck inputs. Keep HUD clean,
+readable and consistent.
+
+========================================================================
+STEP 9 | MASTER PROMPT 7 — Cars, Bikes and Vehicle Physics
+========================================================================
+
+Create a complete professional vehicle system for STREET EMPIRE.
+
+Categories: hatchbacks, sedans, SUVs, sports cars, supercars, pickups,
+vans, taxis, auto-rickshaws, buses, trucks, tractors, scooters, commuter
+motorcycles, sports motorcycles and cruisers.
+
+Use original or properly licensed models. Each vehicle needs correct
+proportions, wheel placement, materials, windows, mirrors, headlights,
+brake lights, indicators, wheel rotation, steering animation,
+suspension, engine and horn sounds, entry/exit points, driver seating,
+camera position and unique handling.
+
+Use reusable vehicle controller architecture instead of duplicate
+scripts. Implement smooth acceleration, braking, reverse, steering,
+suspension and speed-sensitive steering. Prevent easy flipping,
+unrealistic sliding and uncontrolled acceleration.
+
+Implement reliable entry/exit without spawning the player inside walls
+or vehicles. Integrate ownership, repair, paint and garage. Use
+simplified physics and lower-detail models on low-end devices. Test
+every vehicle independently.
+
+========================================================================
+STEP 10 | MASTER PROMPT 11 — Camera System
+========================================================================
+
+Create a professional camera system for STREET EMPIRE.
+
+Modes: third-person character, close/standard/far vehicle chase,
+first-person driving, motorcycle, cinematic, aircraft and photo mode.
+
+Implement smooth following, collision avoidance, adjustable distance and
+sensitivity. Prevent camera clipping through buildings, roads and
+vehicles. Use speed-sensitive distance where appropriate. Switch
+smoothly when entering or exiting vehicles. Prevent sudden rotation,
+excessive shaking and motion sickness.
+
+Remember selected camera mode where appropriate. Provide touch camera
+rotation and configurable sensitivity.
+
+========================================================================
+STEP 11 | MASTER PROMPT 8 — Garage and Vehicle Showroom
+========================================================================
+
+Build a professional 3D garage and vehicle showroom.
+
+Include owned and available vehicles, categories, details, 360-degree
+preview, purchase/unlock, select, spawn, test drive, paint and wheel
+customization, repair and vehicle statistics.
+
+Show actual configuration values for top speed, acceleration, handling
+and braking, not fake statistics. Create a premium showroom with
+realistic lighting and an optimized rotating camera. Allow inspection
+before selection.
+
+Purchases must deduct in-game money and save ownership. Prevent
+duplicate purchases and negative balances. Persist selected paint and
+customization after restart. Confirm purchases. Load only the currently
+selected vehicle model in the showroom to reduce memory consumption.
+
+========================================================================
+STEP 12 | MASTER PROMPT 9 — Open-World Indian City
+========================================================================
+
+Create a detailed, believable and explorable Indian open-world city for
+STREET EMPIRE.
+
+Districts: modern city center, residential colony, local market,
+village, industrial district, highway network, airport, railway station
+surroundings, shopping district, park, hospital, police station, petrol
+pump, vehicle repair workshop and parking areas.
+
+Include realistic roads, footpaths, intersections, road markings,
+traffic signals, streetlights, trees, shops, buildings, signs and
+environmental props. Connect roads to meaningful destinations. Avoid
+empty repetitive terrain and randomly scattered objects. Use believable
+Indian architecture and original signage.
+
+Ensure roads are wide enough for vehicles, intersections are connected
+and important objects have collision. Use world streaming,
+distance-based LOD, occlusion and chunk loading. Load nearby districts
+and necessary distant scenery only. Do not load the entire world at
+startup. Reduce environment density on low-end devices.
+
+========================================================================
+STEP 13 | MASTER PROMPT 10 — NPC Pedestrians and Traffic AI
+========================================================================
+
+Create a living city with intelligent pedestrian NPCs and autonomous
+traffic.
+
+Pedestrians: walk on sidewalks, follow navigation paths, cross at
+crossings, wait at signals, avoid obstacles and moving vehicles, enter
+designated shops or destinations where supported, sit on benches, use
+varied idle animations and natural walking speeds.
+
+Traffic: follow lanes, stop at red lights, continue on green, slow near
+obstacles, maintain safe following distance, turn at intersections,
+indicate turns, avoid spawning inside vehicles, recover from blocked
+routes and despawn outside the player’s view.
+
+Use navigation networks and state machines. Do not let NPCs walk through
+walls, drive through buildings or stand permanently in roads. Use
+pooling and distance-based AI updates. Reduce density and update
+frequency on low-end devices while keeping nearby behavior responsive.
+
+========================================================================
+STEP 14 | MASTER PROMPT 12 — Graphics, Lighting and Weather
+========================================================================
+
+Improve graphics with a scalable professional rendering system.
+
+Use consistent realistic materials, improved vehicle paint and glass,
+road and building textures, natural sky, directional sunlight,
+atmospheric distance fog, scalable shadows, streetlights, headlights,
+brake lights and environmental lighting.
+
+Weather: sunny, cloudy, sunset, night, light rain, heavy rain and fog.
+Implement smooth day/night transitions. Weather should affect lighting,
+visibility, sound and road appearance where performance allows.
+
+Use lightweight approximations on low-end devices. Avoid expensive
+real-time reflections, excessive transparency and unnecessary
+post-processing. Provide Ultra Low, Low, Medium, High and Ultra presets
+that change actual rendering parameters, not just labels.
+
+========================================================================
+STEP 15 | MASTER PROMPT 13 — Missions, Money and Progress
+========================================================================
+
+Create a complete mission, career and progression system. Preserve
+existing working missions.
+
+Categories: delivery, taxi, vehicle transport, parking, racing, driving
+training, exploration, airport transport, rescue and assistance,
+time-based challenges.
+
+Every mission needs a title, description, starting location, clear
+objectives, map marker, progress tracking, success and failure
+conditions, reward, retry option and completion screen.
+
+Add earned in-game money for vehicles, repairs, paint and supported
+customization. Create player levels, achievements, statistics and
+unlocks. Save mission completion, money, owned vehicles, selected
+character and settings. Prevent duplicate rewards and corrupted saves.
+Add autosave and safe recovery. Do not display missions that cannot be
+completed.
+
+========================================================================
+STEP 16 | MASTER PROMPT 14 — Phone, Map and In-Game Menu
+========================================================================
+
+Create a complete in-game smartphone interface and map system.
+
+Phone apps: Map, GPS navigation, Contacts, Garage, Missions, Messages,
+Vehicle delivery, Weather, Player profile and Settings.
+
+Use a modern smartphone-inspired design with original icons. Map should
+display player location, roads, districts, missions, garages, shops,
+petrol pumps, important destinations and selected GPS route. Allow zoom,
+pan and waypoint placement. GPS routes must follow connected roads.
+
+Vehicle delivery must spawn owned vehicles at valid nearby locations.
+Phone apps must open and close correctly. Pause/resume must not break
+physics, audio or touch controls. All displayed options must work.
+
+========================================================================
+STEP 17 | MASTER PROMPT 15 — Music, Sound and Game Feel
+========================================================================
+
+Create a professional audio and game-feel system.
+
+Audio: menu music, background music, city ambience, traffic, vehicle
+engines, motorcycles, horns, brakes, tyres, footsteps, rain, wind, UI
+sounds, mission start and completion.
+
+Use original or properly licensed audio. Engine sound should respond to
+speed and acceleration. Use spatial audio for nearby world sounds. Add
+separate volume controls for music, effects, ambience and vehicle
+sounds. Smooth transitions between menu, gameplay, pause and loading.
+Stream long tracks instead of loading all into memory.
+
+Add subtle visual and audio feedback for button presses, mission
+completion and vehicle selection. Avoid excessive screen shake, loud
+repeated sounds and unnecessary effects.
+
+========================================================================
+FINAL STEP 18 | REPEAT MASTER PROMPT 17 — FINAL QA
+========================================================================
+Run the complete final quality audit after all systems are integrated.
+Use the full Prompt 17 above.

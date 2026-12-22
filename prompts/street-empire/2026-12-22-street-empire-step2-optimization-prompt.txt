@@ -1,0 +1,52 @@
+STREET EMPIRE — ADVANCED LOW-END MOBILE OPTIMIZATION SYSTEM
+Received from Mohd on Signal, 2026-12-22 17:31 IST (message 1797940908983)
+
+Act as a senior mobile game performance engineer.
+
+Optimize my existing Street Empire project to deliver professional-looking graphics with smooth gameplay on low-end Android devices, especially Infinix Smart 9 HD.
+
+Implement the following systems where appropriate:
+
+1. Automatic Level of Detail (LOD).
+2. Frustum and occlusion culling.
+3. World chunk streaming.
+4. Background resource loading.
+5. Texture compression.
+6. Baked environment lighting.
+7. Object pooling.
+8. GPU instancing and shared materials.
+9. Dynamic resolution scaling.
+10. Adaptive graphics quality.
+11. Distance-based NPC simulation.
+12. Distance-based traffic simulation.
+13. Simplified distant vehicle physics.
+14. Optimized collision shapes.
+15. Shadow distance and quality scaling.
+16. Lightweight mobile shaders.
+17. Resource unloading and memory management.
+18. Frame pacing and FPS limiting.
+19. Android memory and crash diagnostics.
+20. Automatic device performance detection.
+
+Create graphics presets:
+- Ultra Low
+- Low
+- Medium
+- High
+- Ultra
+
+Prioritize stable 30 FPS on supported low-end devices.
+
+High graphics should use optimized assets and rendering techniques instead of unnecessarily expensive effects.
+
+Never load the entire city, all vehicles, all NPCs and all textures at startup.
+
+Preserve existing gameplay, missions, vehicles, controls and save data.
+
+Profile CPU, GPU, RAM, draw calls, frame time and loading time.
+
+Diagnose the actual crash before attempting fixes.
+
+Test on the target Android device before claiming success.
+
+Provide a complete performance report before and after optimization.

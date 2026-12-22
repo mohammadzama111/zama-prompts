@@ -1,0 +1,718 @@
+STREET EMPIRE COMPLETE GAME UPGRADE BLUEPRINT Reference direction:
+Indian Bikes Driving 3D-style accessible open-world gameplay Target:
+Low-end Android to high-end Android devices Document purpose: Complete
+design, feature, UI, gameplay, animation, audio, vehicle, NPC,
+optimization and development roadmap.
+
+====================================================================== 1.
+PROJECT VISION
+======================================================================
+
+Street Empire should become a polished, feature-rich 3D open-world
+Indian city simulator. The goal is not merely to add buttons or
+vehicles. The game needs a complete, consistent and reliable gameplay
+experience with professional menus, responsive touch controls, detailed
+vehicles, character animation, intelligent NPCs, aircraft, missions,
+city activities, sound, graphics and device optimization.
+
+Reference direction: - Accessible controls and broad vehicle variety
+inspired by Indian Bikes Driving 3D. - A distinct Street Empire visual
+identity. Do not copy another game’s assets, branding or exact
+interface. - Smooth and stable gameplay on low-end Android phones,
+including devices in the class of Infinix Smart 9 HD. - Scalable
+graphics so stronger devices can display better visuals without forcing
+expensive effects on weaker devices.
+
+The most important rule: fix the existing game’s stability and broken
+systems before adding large new features.
+
+======================================================================
+2. EXISTING STREET EMPIRE SYSTEMS — BASELINE FROM THE UPLOADED REPORT
+======================================================================
+
+The supplied feature report describes build 0.2.18-tex-test, dated 22
+December 2026. Its status labels mean: - WORKING: reported as
+implemented and verified. - PARTIAL: implemented but incomplete or not
+fully verified. - NOT WORKING: code exists but does not work correctly,
+or is unavailable in the build.
+
+Existing main menu: - PLAY. - CHOOSE YOUR HERO (partial; Himraj is the
+only fully prepared hero). - SETTINGS. - ABOUT. - EXIT. - Night city
+background. - Version/build stamp. - Crash recovery panel.
+
+Existing intro and loading: - Intro scene. - City loaded in seven
+columns. - Trees, poles, props, signals, ramps and windows loaded
+progressively. - Vehicle models loaded in the background. - Shader
+warmup. - Traffic and pedestrians loaded after the city. - Loading
+progress and memory readout.
+
+Existing settings: - Five quality levels, 0 to 4. - Music on/off and
+volume. - Camera/look inversion. - Left-handed controls. - FPS
+display. - Settings persistence.
+
+Existing on-foot controls: - Joystick. - Sprint. - Jump. - Punch
+(partial because character clips do not work correctly). - Gun (partial
+for the same animation issue). - Style/dance (partial for the same
+animation issue). - Phone. - Enter vehicle. - View/camera. - Settings
+gear. - Minimap. - HUD for money, time, mission and health.
+
+Existing vehicle controls: - Accelerator. - Brake. - Left/right
+steering. - Horn. - Indicators. - Lights. - Bike stunt. - Exit
+vehicle. - On-foot buttons hide while inside a vehicle. - Bike-specific
+controls are partially verified.
+
+Existing gameplay: - Walking, running and jumping. - Health system. -
+Respawn (partial; character remains lying down after respawn). - Money
+earned from jobs. - Wanted level (partial). - Police vehicle. -
+Traffic. - Pedestrians. - Day/night clock. - Sun and moon lighting. -
+Weather (partial). - Vehicle enter/exit (partial because animation clips
+are broken). - Bike seating. - Passenger system (partial). - Vehicle
+collision smoke. - Bike suspension. - Engine on/off and vehicle lamps. -
+Traffic signals. - Street lights. - Health pickup. - Ammo pickup
+(partial). - Phone vehicle call/garage (partial).
+
+Existing vehicle types listed in the report: - Family sedan. -
+Hatchback. - SUV. - Estate car. - City taxi. - Tuk-tuk. - Family
+minivan. - Sport motorcycle. - Cruiser motorcycle. - Motor scooter. -
+Ambulance. - Delivery van. - Pickup truck. - Police car. - Vehicle paint
+colour options. - Vehicle reflections (partial; body still looks flat).
+
+Existing missions: - First Shift. - Get Moving. - Breakdown. - Low
+Tide. - Gully Cricket. - Buried. - Air Time. - Code Red. - Heat. -
+Street Empire. - Mission types: do_job, goto, survive and timed. -
+Objectives, rewards and time limits. - Mission failure/debrief. -
+Mission markers.
+
+Existing map, phone and screens: - Minimap. - Full map (partial). -
+Phone Call (partial). - Contacts (partial). - Delivery app. - Garage app
+(partial). - Calendar (partial). - Paint app. - Weather app (partial). -
+Messages (partial). - Phone close. - District name banner. - Pause
+screen (partial). - Death/WASTED screen (partial). - Photo mode
+(partial).
+
+Known broken or incomplete areas in the report: - Himraj animation: 52
+tracks load but the body does not move; character appears lying down.
+NOT WORKING. - Respawn: character remains lying down because of the
+animation problem. NOT WORKING. - Vehicle body reflections/materials:
+still looks flat. PARTIAL. - APK install: report says public 0.2.17 APK
+showed “package appears to be invalid” on the user’s phone. NOT WORKING
+at report time. - Camera distance: changed but not fully verified. -
+Vehicle control switching: needs on-device verification. - Background
+music, ambience, radio and effects: implemented in code but not fully
+verified in play. - Character clothing system: not started. - Web build:
+older 0.2.17 export existed, but current build web export was not
+complete. - Some lion models/variants were intentionally excluded or
+unfinished.
+
+Existing economic/progression rules: - Money comes from jobs, streak
+bonuses and fishing. - Money is spent on repairs, paint and shop
+purchases. - Purchases are rejected if the player cannot afford them. -
+Health decreases when hurt and increases through health pickups. -
+Wanted level rises for certain actions witnessed by police and falls
+when the player is caught or hides. - Missions start through the Jobs
+app or world markers. - Mission objectives determine completion and
+rewards. - Auto-save stores money, completed missions, unlocks, vehicle
+paint and settings. - Traffic, pedestrians and vehicle world positions
+are not currently saved according to the report. - Hero choice is saved
+separately.
+
+This baseline must be preserved. Do not delete working systems or
+replace them with incomplete duplicates.
+
+======================================================================
+3. COMPARISON AND UPGRADE TARGET
+======================================================================
+
+Use Indian Bikes Driving 3D as a broad gameplay reference for: - Simple,
+accessible mobile driving controls. - Large vehicle variety. - Cars and
+bikes. - Helicopters and aircraft. - Free-roam vehicle gameplay. - NPCs
+and traffic activity. - Easy-to-understand mobile HUD and interactions.
+
+Street Empire should build its own implementation and identity.
+
+Upgrade comparison: - Main menu: move from basic menu to polished
+animated 3D menu. - Hero: move from one complete hero to multiple fully
+animated characters. - Character animation: repair the broken animation
+system. - Cars: expand from the existing vehicle set to a larger
+collection of detailed models. - Bikes: expand commuter, sports,
+cruiser, scooter and superbike options. - Helicopter: add flyable
+helicopter system. - Aircraft: add flyable passenger/private aircraft
+and jets. - Pedestrians: upgrade existing pedestrians with more
+intelligent behaviours. - Traffic: upgrade basic traffic into
+lane-following and signal-aware AI. - Garage: expand partial garage into
+complete showroom and ownership system. - Controls: professional,
+customizable touch HUD. - Camera: multiple smooth camera modes. -
+Graphics: improved materials, lighting and reflections with scalable
+settings. - Audio: complete and verified sound system. - Low-end
+support: investigate crash and implement memory/performance scaling. -
+Missions: expand existing ten missions without removing them. - Map:
+complete GPS and full map. - Phone/pause/death/photo mode: finish all
+partial screens.
+
+This is a feature comparison, not a claim that the internal source code
+of the reference game has been inspected.
+
+======================================================================
+4. PROFESSIONAL MAIN MENU
+======================================================================
+
+Menu options: 1. PLAY — start gameplay. 2. STORY MODE — career and
+missions. 3. FREE ROAM — explore the city without an active mission. 4.
+GARAGE — browse and select owned vehicles. 5. CHARACTER — choose and
+customize the hero. 6. MAP — view the complete city map. 7. SETTINGS —
+graphics, audio, controls and accessibility. 8. PROFILE — player
+progress and statistics. 9. DAILY REWARDS — optional daily reward
+system. 10. ABOUT — game information, credits and version.
+
+Visual design: - 3D city background. - Selected player character and
+vehicle. - Slow cinematic camera movement. - Subtle moving traffic and
+city lights. - Consistent typography and icon style. - Smooth button
+hover/press/tap feedback. - Smooth transitions between screens. - Clear
+loading state and real progress reporting. - Keep the menu scene
+lightweight; do not load the entire gameplay city just to display the
+menu.
+
+======================================================================
+5. CHARACTER SYSTEM
+======================================================================
+
+Create a complete character framework rather than adding unconnected
+character models.
+
+Character selection/customization: - Multiple male characters. -
+Different faces and hairstyles. - Shirts, T-shirts, jackets and
+outfits. - Pants and shoes. - Accessories. - Outfit selection and unlock
+progression. - Save selected character and appearance.
+
+Required animation states: - Idle. - Walk. - Run/sprint. - Start and
+stop movement. - Turn and direction changes. - Jump. - Fall. - Land. -
+Punch. - Weapon-ready/appropriate action states, where supported by the
+game’s design. - Phone use. - Dance/style. - Enter car. - Exit car. -
+Enter bike. - Bike seating. - Passenger seating. - Death/fall state. -
+Respawn/get-up. - Interaction animations.
+
+Animation engineering requirements: - Confirm the character skeleton and
+animation rig match. - Verify animation retargeting and bone mapping. -
+Verify root motion versus in-place animation expectations. - Verify
+animation state machine transitions. - Ensure idle is the safe fallback
+state. - Ensure respawn resets the character to a valid upright state. -
+Check animation layers and blending. - Test all clips in the actual
+Android build. - Do not mark an animation complete just because an
+animation file or track loads.
+
+First priority: fix Himraj’s existing broken animation and respawn
+before creating many new characters.
+
+======================================================================
+6. PROFESSIONAL TOUCH CONTROL SYSTEM
+======================================================================
+
+Controls must be inspired by familiar mobile driving games while
+maintaining Street Empire’s own style.
+
+On-foot HUD: - Virtual joystick. - Sprint. - Jump. - Punch/action. -
+Weapon/action button if retained. - Style/dance. - Phone. - Enter
+vehicle when near a usable vehicle. - Camera/view. - Settings. -
+Minimap. - Money, time, mission and health display.
+
+Vehicle HUD: - Accelerator. - Brake. - Left steering. - Right
+steering. - Horn. - Left/right/hazard indicators. - Headlights. - Exit
+vehicle. - Camera/view. - Speedometer. - Gear/engine status where
+appropriate. - Radio. - Bike-only stunt control. - Vehicle-specific
+additional controls.
+
+Aircraft HUD: - Throttle. - Pitch up/down. - Roll left/right. - Yaw
+left/right. - Ascend/descend for helicopter. - Landing gear for suitable
+aircraft. - Take-off and landing assistance if needed. - Altitude and
+speed indicators. - Camera.
+
+Customization: - Resize buttons. - Move buttons. - Change button
+opacity. - Left-handed/right-handed layout. - Steering sensitivity. -
+Joystick sensitivity. - Camera sensitivity. - Optional tilt steering. -
+Separate layouts for walking, cars, bikes and aircraft. - Save control
+layout. - Restore default layout.
+
+Interaction behaviour: - Accelerator and brake support press-and-hold. -
+Steering supports continuous input while held. - Buttons visibly respond
+to touch. - Touch release must stop the associated continuous input. -
+Prevent stuck accelerator/steering if the app loses focus or touch is
+interrupted. - Avoid overlapping touch targets. - Adapt HUD placement to
+different screen aspect ratios and safe areas. - Hide irrelevant on-foot
+buttons while driving and restore them on exit. - Do not force one
+control scheme onto every vehicle type.
+
+HUD visual style: - Dark translucent circular buttons. - Clear
+high-contrast icons. - Consistent button sizes and spacing. - Distinct
+but restrained colours for important controls. - Readable speedometer
+and minimap. - Avoid clutter and excessive screen coverage.
+
+======================================================================
+7. COMPLETE VEHICLE COLLECTION
+======================================================================
+
+Vehicle categories to plan for:
+
+Cars: - Hatchbacks. - Family sedans. - Luxury sedans. - Sports sedans. -
+SUVs. - Off-road SUVs. - Coupes. - Sports cars. - Supercars. -
+Hypercars. - Estate cars. - Minivans. - Taxis.
+
+Utility and public transport: - Pickup trucks. - Delivery vans. -
+Trucks. - Trailers. - Buses. - Auto-rickshaws. - Tractors.
+
+Emergency: - Ambulances. - Fire engines. - Police cars. - Rescue
+vehicles.
+
+Two-wheelers: - Commuter motorcycles. - Sports motorcycles. -
+Superbikes. - Cruisers. - Scooters. - Electric scooters.
+
+Aircraft: - Civilian helicopters. - Rescue helicopters. - Passenger
+aircraft. - Private aircraft. - Private jets.
+
+Vehicle model quality: - Accurate body proportions. - Distinct front and
+rear design. - Proper doors. - Windows and glass. - Side mirrors. -
+Headlights and tail lights. - Wheels and tyres. - Interior dashboard. -
+Steering wheel. - Seats. - Brake lights. - Indicators. - Exhaust. -
+Number plates. - Realistic paint and material response.
+
+Vehicle animation and behaviour: - Wheel rotation. - Steering
+rotation. - Suspension movement. - Door opening and closing. - Headlight
+switching. - Brake lights. - Indicators. - Engine vibration where
+appropriate. - Exhaust effects. - Collision response. - Damage and
+smoke. - Entry and exit animations. - Correct seating positions. -
+Passenger seating positions. - Vehicle-specific camera placement.
+
+Every vehicle needs its own handling profile: - Acceleration. -
+Braking. - Steering response. - Maximum speed. - Suspension. - Grip. -
+Mass/physics characteristics. - Engine sound. - Appropriate camera. -
+Appropriate controls.
+
+Do not use one generic box-shaped model for every car. Use distinct
+silhouettes, proportions and details. Use optimized LOD variants for
+distant vehicles.
+
+======================================================================
+8. SHOWROOM AND GARAGE
+======================================================================
+
+Garage sections: - Cars. - Bikes. - Scooters. - Trucks. - Helicopters. -
+Aircraft.
+
+Garage features: - 3D vehicle preview. - 360-degree rotation. - Vehicle
+name and category. - Performance specifications. - Ownership status. -
+Purchase price. - Unlock requirements. - Select active vehicle. - Test
+drive. - Paint customization. - Wheel selection. - Performance
+upgrades. - Lighting customization. - Repair. - Vehicle details.
+
+Ownership and economy: - Purchased vehicles remain owned after
+restart. - Selected vehicle is saved. - Vehicle upgrades and paint are
+saved. - Purchases fail safely if the player lacks money. - Do not
+duplicate currency deductions. - Test-drive vehicles should not
+accidentally become owned. - Locked vehicles show clear unlock
+requirements.
+
+======================================================================
+9. HELICOPTER AND AIRCRAFT FLIGHT SYSTEM
+======================================================================
+
+A flyable aircraft requires a real flight controller, not only a 3D
+model.
+
+Helicopter controls: - Ascend. - Descend. - Forward. - Backward. -
+Left. - Right. - Rotate/yaw. - Land. - Take off. - Camera.
+
+Aeroplane controls: - Throttle. - Pitch. - Roll. - Yaw. - Landing
+gear. - Take-off. - Landing. - Camera.
+
+Flight systems: - Airport. - Runway. - Helipads. - Aircraft parking. -
+Flight camera. - Speedometer. - Altitude indicator. - Fuel indicator if
+fuel is implemented. - Engine audio. - Propeller animation. - Rotor
+animation. - Landing and take-off states. - Collision and ground-contact
+handling.
+
+Use a separate aircraft physics and input controller. Do not reuse the
+car controller for aircraft.
+
+======================================================================
+10. NPC AI AND LIVING CITY
+======================================================================
+
+Existing report says traffic and pedestrians are present. Upgrade them
+into more convincing city AI.
+
+Pedestrian behaviours: - Walk on footpaths. - Cross roads at suitable
+crossing points. - Wait at traffic signals. - Enter and exit selected
+shops. - Sit on benches. - Walk in groups. - Talk or idle with other
+NPCs. - Visit selected public places. - React to approaching vehicles. -
+Follow simple daily routines. - Avoid obstacles. - Recover from blocked
+paths.
+
+Traffic AI: 1. Spawn vehicles at valid road spawn points. 2. Follow road
+paths. 3. Maintain lane position. 4. Stop at red traffic lights. 5. Move
+at green lights. 6. Detect vehicles and obstacles ahead. 7. Slow down
+and maintain safe spacing. 8. Turn correctly at intersections. 9. Use
+indicators where appropriate. 10. Park or stop at designated locations.
+11. Despawn safely when far from the player. 12. Reuse pooled vehicles
+instead of repeatedly creating and destroying them.
+
+Additional NPC systems: - Different appearances and clothing. -
+Different walking speeds. - Different vehicle types. - Bus stops. -
+Parking AI. - Taxi pickup/drop-off. - Passenger boarding. - NPC vehicle
+occupants. - Emergency vehicle behaviour.
+
+Performance rules: - Scale NPC and traffic count by device capability. -
+Use distance-based update rates. - Use simplified AI for distant NPCs. -
+Use object pooling. - Avoid expensive physics on distant objects. - Keep
+the city from feeling empty on low settings while maintaining a safe
+memory budget.
+
+======================================================================
+11. CITY AND OPEN-WORLD SYSTEM
+======================================================================
+
+Districts and locations: 1. Downtown. 2. Residential area. 3. Market. 4.
+Industrial area. 5. Highway. 6. Airport. 7. Village. 8. Beach. 9.
+Railway station. 10. Shopping district. 11. Hospital. 12. Police
+station. 13. Petrol pump. 14. Parking areas. 15. Parks.
+
+World interactions: - Enter selected shops. - Petrol stations. - Vehicle
+showroom. - Hospital. - Houses. - Garages. - ATM. - Restaurants. - Bus
+stops. - Airport. - Fuel stations if fuel is implemented. - Vehicle
+parking.
+
+Environment animation: - Trees moving in wind. - Moving clouds. - Water
+waves. - Flags moving. - Working traffic signals. - Street lights. -
+Animated shop signs. - Moving vehicles. - Birds and ambient city
+activity.
+
+Use streaming/chunk loading so distant parts of the city do not all
+remain fully loaded.
+
+======================================================================
+12. CAMERA SYSTEM
+======================================================================
+
+Camera modes: - Third Person: default on-foot and general gameplay. -
+Close Chase: close vehicle-follow camera. - Far Chase: wider vehicle
+view. - First Person: vehicle interior, where supported. - Cinematic:
+smooth camera movement. - Top View: view from above. - Free Camera:
+photo mode.
+
+Camera requirements: - Smooth follow. - Collision detection. - Prevent
+camera clipping through ground and buildings. - Smooth camera
+rotation. - Adjustable distance. - Adjustable sensitivity. - Separate
+camera offsets for cars, bikes and aircraft. - Stable camera transitions
+when entering and exiting vehicles. - Sensible default camera
+distance. - Save camera preferences.
+
+======================================================================
+13. SOUND AND MUSIC SYSTEM
+======================================================================
+
+Sound categories: - City traffic. - Crowd ambience. - Wind. - Car
+engine. - Car horn. - Brakes and tyre sounds. - Bike engine. - Gear
+shifting. - Aircraft engine. - Helicopter rotor. - Character
+footsteps. - Clothing movement. - UI button taps. - UI selection. -
+Mission start. - Mission objective. - Mission completion. - Rain and
+thunder. - Birds and environment. - Garage vehicle preview.
+
+Music: - Main menu music. - Gameplay music. - Four radio stations. -
+Radio volume. - Music on/off. - Sound effects volume. - Ambient volume.
+
+Radio should be available in suitable vehicles. Audio should be verified
+in the actual game, not only assumed to work because audio code exists.
+
+Optimization: - Stream long music tracks. - Avoid loading every sound
+into memory at once. - Reuse audio players where appropriate. - Limit
+overlapping ambient sounds. - Stop or fade sounds when scenes unload. -
+Ensure vehicle engine sound responds to engine state and speed.
+
+======================================================================
+14. WEATHER AND DAY/NIGHT
+======================================================================
+
+Weather options: - Sunny. - Cloudy. - Rain. - Heavy rain. - Fog. -
+Sunset. - Night.
+
+Weather effects: - Road material changes. - Headlight visibility. -
+Windshield wiper animation. - Rain particles. - Puddles. - Cloud
+movement. - Ambient audio changes. - Lighting adjustments. - Wet-road
+reflections where supported.
+
+Day/night: - Working city clock. - Sun and moon movement or appropriate
+lighting transitions. - Street lights at night. - Vehicle headlights. -
+Building and shop lights. - Dawn, daytime, sunset and night colour
+changes.
+
+Keep weather and day/night effects scalable for low-end devices.
+
+======================================================================
+15. MISSIONS AND CAREER
+======================================================================
+
+Preserve the ten existing missions: - First Shift. - Get Moving. -
+Breakdown. - Low Tide. - Gully Cricket. - Buried. - Air Time. - Code
+Red. - Heat. - Street Empire.
+
+Expand with new mission categories: - Delivery. - Taxi driving. -
+Vehicle transport. - City racing. - Parking challenge. - Driving
+school. - Airport transport. - Helicopter transport. - Rescue
+missions. - Exploration. - Time challenge. - Passenger pickup.
+
+Career progression: - Beginner: basic driving and exploration. - Driver:
+delivery and taxi missions. - Professional: advanced vehicle
+challenges. - Explorer: city and aircraft activities. - Empire Builder:
+properties, garage and business progression.
+
+Mission UI: - Objective. - Distance. - Timer. - Reward. - Progress. -
+Destination marker. - Completion results. - Failure reason. - Retry
+option. - Return to free roam.
+
+Keep existing mission objective types: do_job, goto, survive and timed.
+Add new mission types without breaking old mission saves.
+
+======================================================================
+16. IN-GAME PHONE
+======================================================================
+
+Phone apps: - Contacts. - GPS Map. - Garage. - Jobs. - Messages. -
+Calendar. - Weather. - Settings. - Vehicle delivery. - Player profile.
+
+Requirements: - Consistent smartphone interface. - Clear app icons. -
+Open/close animation. - Functional back/close control. - Correct app
+navigation. - Save relevant settings. - Phone interaction should not
+cause unintended player movement. - Provide a setting for whether the
+world pauses or slows while the phone is open. - Complete the currently
+partial apps rather than displaying nonfunctional placeholders.
+
+======================================================================
+17. GRAPHICS AND VISUAL QUALITY
+======================================================================
+
+Visual upgrades: - PBR materials where practical. - Better road
+textures. - Better building textures. - Realistic vehicle paint. - Glass
+transparency. - Metallic surfaces. - Ambient occlusion only where
+affordable. - Improved shadows. - Better sky and clouds. - LOD models. -
+Distance fog. - Optimized reflections. - Better character materials. -
+High-quality UI icons. - Consistent post-processing by quality tier.
+
+Vehicle material requirements: - Paint should have appropriate roughness
+and metallic response. - Glass should be visually distinct from body
+paint. - Tyres should not look like painted plastic. - Lights should
+have suitable emissive materials. - Interior materials should differ
+from exterior materials.
+
+Do not enable every expensive effect on every device. Graphics must
+scale by preset and actual device capability.
+
+======================================================================
+18. LOW-END ANDROID PERFORMANCE — CRITICAL
+======================================================================
+
+The user’s reported critical issue is that Street Empire crashes on or
+around the main menu on an Infinix Smart 9 HD. The exact cause has not
+yet been established. Do not guess the cause. Inspect logs and reproduce
+the crash.
+
+Performance priorities: 1. Crash-free startup. 2. APK installs
+correctly. 3. Menu opens reliably. 4. Gameplay scene loads without
+memory spikes. 5. Stable input and controls. 6. Stable gameplay frame
+rate. 7. No memory leaks or repeated resource accumulation. 8. Reliable
+save/load. 9. Graphics scaling. 10. Device compatibility testing.
+
+Graphics presets: - Ultra: high-quality textures, improved shadows,
+detailed reflections and longer draw distance. - High: balanced
+lighting, medium shadows, detailed vehicles and moderate traffic. -
+Medium: reduced shadows, optimized textures and moderate city density. -
+Low: simple materials, low-cost lighting, reduced NPCs and traffic. -
+Ultra Low: minimum memory use, lightweight rendering and essential
+gameplay systems.
+
+Suggested initial target: - Aim for stable 30 FPS on low preset on
+supported low-end devices. - Offer 60 FPS only when the device can
+sustain it. - Stability and crash-free gameplay are more important than
+a high FPS number.
+
+Technical optimization checklist for a Godot-based project: - Test
+Android Compatibility renderer and verify the chosen renderer on target
+devices. - Do not load the entire gameplay world during menu startup. -
+Stream city regions/chunks. - Set texture memory budgets. - Use
+mobile-friendly texture compression. - Use LOD for vehicles, buildings
+and NPCs. - Use object pooling for traffic and pedestrians. - Reduce
+unnecessary physics processing. - Stream long audio resources. - Clean
+up unused resources. - Investigate shader warmup cost. - Detect memory
+leaks. - Unload background resources safely. - Add low-memory fallback
+behaviour. - Validate Android architecture and package settings. - Test
+APK installation on the actual target phone. - Capture crash logs and
+identify the first meaningful error. - Test repeated launch, scene
+changes, pause/resume and low-memory conditions.
+
+Loading sequence: 1. Load core game resources. 2. Load player and
+essential animations. 3. Load the nearby city region. 4. Load nearby
+vehicles and NPCs. 5. Initialize gameplay HUD. 6. Start optional distant
+content progressively.
+
+Do not load all vehicles, all characters, all NPCs and the complete city
+into memory at startup.
+
+======================================================================
+19. ADDITIONAL PROFESSIONAL SYSTEMS
+======================================================================
+
+Save/load: - Money. - Completed missions. - Unlocks. - Owned vehicles. -
+Selected vehicle. - Vehicle paint and upgrades. - Selected character and
+outfit. - Settings. - Control layout. - Player progress.
+
+Auto-save: - Save after important milestones. - Save after purchases and
+unlocks. - Save after mission completion. - Avoid saving every frame. -
+Use safe file writing and recovery from incomplete saves. - Preserve
+compatibility with existing save data.
+
+Other systems: - GPS navigation. - Vehicle ownership. - Parking and
+garage persistence. - Optional fuel and refilling. - Vehicle repair. -
+Vehicle customization. - Property ownership. - Shop system. -
+Achievements. - Player statistics. - Pause menu. - Photo mode. -
+Notifications. - Tutorial. - Accessibility options.
+
+Pause menu: - Resume. - Restart mission, when appropriate. - Map. -
+Settings. - Controls. - Return to main menu. - Quit/exit where
+supported.
+
+Photo mode: - Free camera. - Camera distance. - Camera angle. -
+Hide/show HUD. - Basic photo framing. - Safe return to gameplay.
+
+======================================================================
+20. PROFESSIONAL VISUAL IDENTITY
+======================================================================
+
+Create one consistent design system for every screen.
+
+Suggested visual direction: - Dark charcoal interface. - White
+typography. - Restrained green accent. - Consistent icon style. - Clear
+spacing and alignment. - Rounded but not excessively rounded buttons. -
+Smooth transitions. - High-quality vehicle thumbnails. - Consistent
+fonts. - No default-looking unstyled controls. - No random UI
+placement. - Consistent design across menu, garage, phone, map, settings
+and pause screens.
+
+UI quality requirements: - Readable on small screens. - Correct scaling
+for different aspect ratios. - Touch targets large enough for mobile. -
+Text contrast suitable for outdoor play. - No overlap with Android
+system areas. - Avoid unnecessary screen clutter. - Provide visual
+feedback for every interactive control.
+
+======================================================================
+21. DEVELOPMENT ROADMAP AND PRIORITY
+======================================================================
+
+PHASE 1 — CRITICAL STABILITY - Investigate Infinix Smart 9 HD crash. -
+Fix APK installation issue. - Fix character animation. - Fix
+respawn/get-up. - Optimize loading and memory. - Regression-test
+existing systems. - Verify the current build on target hardware.
+
+PHASE 2 — CORE GAMEPLAY - Complete touch controls. - Improve camera
+system. - Complete character system. - Improve vehicle handling. -
+Redesign HUD. - Complete pause and phone systems.
+
+PHASE 3 — VEHICLES - Add detailed car models. - Expand bike
+collection. - Complete garage and showroom. - Add customization. - Add
+helicopter and aircraft systems.
+
+PHASE 4 — LIVING CITY - Improve pedestrian AI. - Improve traffic AI. -
+Add passenger behaviour. - Improve road network. - Add weather. - Add
+city activities.
+
+PHASE 5 — CONTENT - Expand career mode. - Add new missions. - Complete
+GPS. - Add shops and properties. - Add achievements.
+
+PHASE 6 — FINAL POLISH - Graphics polish. - Sound and music
+verification. - UI animations. - Device testing. - Performance
+testing. - Final APK validation.
+
+Do not attempt all phases in one untested change. Implement, build, test
+and fix one coherent group at a time.
+
+======================================================================
+22. MANDATORY DEVELOPER IMPLEMENTATION RULES
+======================================================================
+
+1.  Do not delete existing working features.
+2.  Preserve existing missions and save data.
+3.  Do not create duplicate systems.
+4.  Every visible button must have a real working function.
+5.  Every animation must be tested in-game.
+6.  Every vehicle must have a functional vehicle controller.
+7.  NPCs must have actual behaviours, not just decorative models.
+8.  Low-memory Android compatibility is mandatory.
+9.  Build and test Android after each phase.
+10. Diagnose crashes using logs and root-cause analysis.
+11. Do not treat placeholder models as final quality.
+12. Do not mark a feature complete just because code was written.
+13. Verify the feature in the actual game.
+14. Test both touch input and touch release.
+15. Test scene transitions and app pause/resume.
+16. Keep performance budgets for CPU, GPU, memory and storage.
+17. Maintain a clear list of completed, partial, blocked and untested
+    features.
+18. Preserve the project’s existing architecture unless a change is
+    justified.
+19. Make backups or use version control before major changes.
+20. Never claim a build works on a device unless it has actually been
+    tested on that device.
+
+======================================================================
+23. SOURCE CODE INSPECTION REQUIRED BEFORE IMPLEMENTATION
+======================================================================
+
+Repository previously provided:
+https://github.com/mohammadzama111/zamacity
+
+The feature report provides a useful baseline, but it does not reveal
+every source file, scene, script or export setting. The actual
+repository/project must be inspected before making code-level claims.
+
+Request or inspect: - project.godot - scenes/ - scripts/ - assets/ -
+addons/ if used - Android export settings and relevant configuration -
+Crash logs from the target device - APK build/install details
+
+First investigate: 1. Why the game crashes on or around the menu on
+Infinix Smart 9 HD. 2. Why Himraj’s animation system is broken. 3. How
+memory usage can be controlled while improving graphics and gameplay.
+
+Do not claim the exact crash cause until logs and project configuration
+have been examined.
+
+======================================================================
+24. FINAL PRODUCT GOAL
+======================================================================
+
+Street Empire should become a complete, polished, feature-rich
+open-world Indian city simulator with:
+
+-   Professional animated main menu.
+-   Multiple fully animated characters.
+-   Responsive customizable touch controls.
+-   Detailed cars, bikes and other vehicles.
+-   Flyable helicopters and aircraft.
+-   Complete garage and showroom.
+-   Intelligent pedestrians and traffic.
+-   Large interactive city.
+-   Smooth camera system.
+-   Complete sound and radio system.
+-   Day/night and weather.
+-   Career and mission progression.
+-   Functional in-game phone.
+-   GPS and map.
+-   Reliable save/load.
+-   Vehicle customization.
+-   Professional graphics.
+-   Scalable low-end Android performance.
+-   Stable APK installation and crash-free startup.
+
+FINAL PRIORITY: Make the game launch and run reliably on the target
+low-end phone first. Fix the broken character animation and core
+controls next. Then expand vehicles, NPCs, city systems, graphics and
+content in tested phases.
+
+The goal is not just a game with many features. The goal is a game where
+every feature looks polished, responds correctly, works reliably and
+performs within the device’s limits.
