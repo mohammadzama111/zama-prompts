@@ -15,3 +15,7 @@ Started 2026-12-22 on his instruction: "Mere all promt all data save karte raho 
 2. Nothing secret is stored here: no tokens, passwords, API keys, keystores or customer personal data. Prompts, blueprints, reference images and specifications only.
 3. Every new prompt, blueprint, spec or reference image for any work is added here when it arrives, without being asked, with its `INDEX.md` line.
 4. Large items stay in the repo unless they outgrow it; the backup copy lives on Hugging Face.
+
+## Which repo is which
+- `zama-prompts` (this repo): his specifications, blueprints, master prompts and reference images, one directory per work.
+- `zama-archive`: the works archive (what each work is, its links, its status and its full record) plus the Zama Archive site.
